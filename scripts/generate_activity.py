@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate assets/activity.svg from public GitHub contribution data.
 
-Style: dark card, glowing cyan 90-day line, peak callout, year heatmap.
+Style: dark card, glowing red 90-day line, peak callout, year heatmap.
 Stdlib only. Run by .github/workflows/activity.yml once a day.
 """
 import datetime as dt
@@ -17,11 +17,11 @@ OUT = ROOT / "assets" / "activity.svg"
 
 W, H = 880, 592
 FONT = "-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',sans-serif"
-CYAN = "#5ee1ff"
-BLUE = "#1aa3ff"
-MUTED = "#8193b2"
-TEXT = "#e6edf3"
-CELL = ["#101a2e", "#0e3a52", "#11608a", "#1d9fd8", "#5ee1ff"]
+CYAN = "#ff2a3c"
+BLUE = "#e11d2e"
+MUTED = "#a89a9d"
+TEXT = "#f5f0f0"
+CELL = ["#1a0a0d", "#5c0a12", "#a30f1f", "#e11d2e", "#ff7a85"]
 
 
 def fetch_rows():
@@ -106,7 +106,7 @@ def main():
         gy = y_base - frac * (y_base - y_top)
         val = round(ymax * frac)
         grid += (
-            f'<line x1="{x0}" y1="{gy:.0f}" x2="{x1}" y2="{gy:.0f}" stroke="#1c2740" '
+            f'<line x1="{x0}" y1="{gy:.0f}" x2="{x1}" y2="{gy:.0f}" stroke="#331418" '
             f'stroke-width="1" stroke-dasharray="2 5" opacity="0.7"/>'
             f'<text x="{x0 - 12}" y="{gy + 4:.0f}" text-anchor="end" font-family="{FONT}" '
             f'font-size="11" fill="{MUTED}">{val}</text>'
@@ -152,7 +152,7 @@ def main():
 <filter id="glow" x="-10%" y="-40%" width="120%" height="180%"><feGaussianBlur stdDeviation="5"/></filter>
 <radialGradient id="bg" cx=".85" cy="0" r="1"><stop offset="0" stop-color="{BLUE}" stop-opacity=".22"/><stop offset=".6" stop-color="{BLUE}" stop-opacity="0"/></radialGradient>
 </defs>
-<rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="18" fill="#070b14" stroke="#1c2740"/>
+<rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="18" fill="#0d0507" stroke="#331418"/>
 <rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="18" fill="url(#bg)"/>
 <text x="40" y="44" font-family="{FONT}" font-size="11.5" font-weight="700" letter-spacing="3" fill="{MUTED}">CONTRIBUTION ACTIVITY · @{USERNAME.upper()}</text>
 {stat(40, f"{total90:,}", "contributions · last 90 days", CYAN)}
@@ -164,9 +164,9 @@ def main():
 <path d="{line}" fill="none" stroke="{BLUE}" stroke-width="5" stroke-linecap="round" opacity=".55" filter="url(#glow)"/>
 <path class="ln" pathLength="1" d="{line}" fill="none" stroke="url(#line)" stroke-width="2.6" stroke-linecap="round"/>
 {months}
-<g class="pk"><rect x="{pill_x:.0f}" y="{max(py - 46, 122):.0f}" width="{pill_w}" height="27" rx="13.5" fill="#0a1424" stroke="{BLUE}"/>
+<g class="pk"><rect x="{pill_x:.0f}" y="{max(py - 46, 122):.0f}" width="{pill_w}" height="27" rx="13.5" fill="#120709" stroke="{BLUE}"/>
 <text x="{pill_x + pill_w / 2:.0f}" y="{max(py - 46, 122) + 18:.0f}" text-anchor="middle" font-family="{FONT}" font-size="12.5" font-weight="700" fill="{TEXT}">{peak_label}</text>
-<circle cx="{px:.1f}" cy="{py:.1f}" r="5" fill="#070b14" stroke="{CYAN}" stroke-width="2.6"/></g>
+<circle cx="{px:.1f}" cy="{py:.1f}" r="5" fill="#0d0507" stroke="{CYAN}" stroke-width="2.6"/></g>
 <text x="40" y="434" font-family="{FONT}" font-size="14.5" fill="{MUTED}"><tspan font-weight="800" fill="{TEXT}">{total_year:,} contributions in the last year</tspan> · {active_year} active days · longest streak {longest} days</text>
 {cells}
 <text x="{legend_x}" y="{hy + 7 * (cell + gap) + 14}" font-family="{FONT}" font-size="10.5" fill="{MUTED}">Less</text>

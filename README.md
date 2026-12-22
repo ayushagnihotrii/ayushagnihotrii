@@ -12,15 +12,16 @@
 
 | Project | What it does | Stack | Status |
 | --- | --- | --- | --- |
-| [Swap Society](https://swapsociety.app) | Campus marketplace where students rent, buy and sell pre-loved items | Next.js, Firebase | Live |
+| RLTC Photos | Google Photos-style Android gallery backed by my own Telegram storage: hash-verified backup, auto-sync, on-device AI (face grouping, smart search) via downloadable models | Kotlin, Jetpack Compose, Rust, MTProto | v1.4.1, building |
 | RLTC | Personal cloud locker and cross-device clipboard, self-hosted on my own hardware, Telegram-backed storage | Rust, Tauri, MTProto | Building |
-| VaniRakshak | AI voice fraud protection for India: detects scam patterns in live calls, in Hindi, English and Hinglish | Kotlin, FastAPI, WebSockets | SIH 2026 |
+| [Swap Society](https://swapsociety.app) | Campus marketplace where students rent, buy and sell pre-loved items | Next.js, Firebase | Live |
+| [VaniRakshak](https://vanirakshak.vercel.app) | AI voice fraud protection for India: detects scam patterns in live calls, in Hindi, English and Hinglish. I build the backend, streaming and privacy layer | Kotlin, FastAPI, WebSockets | SIH 2026, internal round |
 | [Digital Bouquet](https://github.com/ayushagnihotrii/Didital_bouquet) | Pick watercolor flowers, choose a vase, write a card, share the bouquet | Next.js, Tailwind CSS | Public |
 | [PhantomLens](https://github.com/ayushagnihotrii/PhantomLens) | Consent-based camera capture demo for cybersecurity awareness | JavaScript | Public |
 
 ## Contact
 
-[GitHub](https://github.com/ayushagnihotrii) · [LinkedIn](https://www.linkedin.com/in/ayushagnihotrii) · [Instagram](https://www.instagram.com/agnihotri.ayu/)
+[GitHub](https://github.com/ayushagnihotrii) · [LinkedIn](https://www.linkedin.com/in/ayush-agnihotri-b3719b380) · [X](https://x.com/ayushagnihotr_i) · [Instagram](https://www.instagram.com/agnihotri.ayu/)
 
 ---
 

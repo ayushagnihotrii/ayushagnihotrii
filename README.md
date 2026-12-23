@@ -12,7 +12,7 @@
 
 | Project | What it does | Stack | Status |
 | --- | --- | --- | --- |
-| RLTC Photos | Google Photos-style Android gallery backed by my own Telegram storage: hash-verified backup, auto-sync, on-device AI (face grouping, smart search) via downloadable models | Kotlin, Jetpack Compose, Rust, MTProto | v1.4.1, building |
+| RLTC Photos | Google Photos-style Android gallery backed by my own Telegram storage: hash-verified backup, auto-sync, on-device AI (face grouping, smart search) via downloadable models | Kotlin, Jetpack Compose, Rust, MTProto | v1.4.3, building |
 | RLTC | Personal cloud locker and cross-device clipboard, self-hosted on my own hardware, Telegram-backed storage | Rust, Tauri, MTProto | Building |
 | [Swap Society](https://swapsociety.app) | Campus marketplace where students rent, buy and sell pre-loved items | Next.js, Firebase | Live |
 | [VaniRakshak](https://vanirakshak.vercel.app) | AI voice fraud protection for India: detects scam patterns in live calls, in Hindi, English and Hinglish. I build the backend, streaming and privacy layer | Kotlin, FastAPI, WebSockets | SIH 2026, internal round |

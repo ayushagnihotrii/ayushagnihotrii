@@ -4,6 +4,10 @@
 
 <img src="./assets/stack.svg" alt="Stack: Rust, TypeScript, Python, Kotlin, Java, Next.js, React, Tauri, FastAPI, WebSockets, MTProto, PostgreSQL, Firebase, Docker, Linux, Git. Currently exploring RAG, LLM agents, local LLMs and vector search" width="880" />
 
+## Current focus
+
+Rust first, with TypeScript and Python alongside. Currently exploring RAG, LLM agents, local LLMs and vector search — learning in public, one small verified step at a time.
+
 ## Activity
 
 <img src="./assets/activity.svg" alt="Contribution activity: last 90 days and the year" width="880" />
